@@ -108,4 +108,3 @@ print(resp.choices[0].message.content)
 
 </div>
 
-<!-- profile-readme-refresh 2026-12-05 -->
