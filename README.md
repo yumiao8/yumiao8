@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yumiao8/baichuanguihai/main/assets/logo-mark.svg" width="76" height="76" alt="百川归海">
+<img src="https://yumiao8.github.io/baichuanguihai/assets/logo-mark.svg" width="76" height="76" alt="百川归海">
 
 # 百川归海 · BAICHUAN GUIHAI
 
